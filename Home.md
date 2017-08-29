@@ -5,6 +5,6 @@ Esto es una prueba de lo que es es un wiki, que es como una serie de páginas de
 
 Dentro de los wikis, también podemos agregar imágenes o videos.
 
-![GitHub logo](http://sotecsis.com/img/logo.png)
+![](http://sotecsis.com/img/logo.png)
 
 
